@@ -60,9 +60,9 @@ Jangan ragu untuk menghubungi kami dan konsultasikan kebutuhan website Anda!
 
 - **Brand:** WebGweh
 - **Service:** Website Development
-- **Email:** [Tambahkan email Anda]
-- **WhatsApp:** [Tambahkan nomor WhatsApp]
-- **Website:** [Tambahkan URL website]
+- **Email:** halo@webgweh.id
+- **WhatsApp:** +6285283070289
+- **Website:** 
 
 ---
 
